@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Velotec — Portal de Ferramentas",
-  "short_name": "Velotec",
+  "name": "Portal Velotec",
+  "short_name": "Portal Velotec",
   "description": "Portal Velotec de ferramentas pedagógicas",
   "start_url": "./",
   "scope": "./",
